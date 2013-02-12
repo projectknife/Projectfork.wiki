@@ -1,0 +1,1 @@
+The template Goggles is no longer part of the distribution. A separate dowlondload is hidden [here](https://projectfork.net/downloads/projectfork-4-goggles/projectfork-4-goggles-4-0-0)
