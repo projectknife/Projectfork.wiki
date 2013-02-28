@@ -35,3 +35,5 @@ copy the downloaded tx.exe in your project folder (eg. Projectfork) and open a s
 simply use the command "tx.exe pull -l <lang>" for <lang> you have to use the language tag from transifex not the joomla language tags. (eg. en_GB, or nl, etc... see picture)
 
 ![transifex language tag](http://img811.imageshack.us/img811/8671/bildschirmfoto20130228u.png)
+
+thats all and you're done...
