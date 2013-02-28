@@ -4,7 +4,7 @@ All translations are welcome to be submitted on our transifex project, but befor
 * If your language exist, feel free to join the translation team.
 * If your language doesn't exist, feel free to create the language.
 
-Please note: To submit something to transifex, you need an account. If you don't have an account, [simply register for free](https://www.transifex.com/signup/)
+Please note: To submit something to transifex, you need an account. If you don't have an account, [simply register one](https://www.transifex.com/signup/) - its free!
 
 2) Fully translated languages files find their way in the repository here on github
 
