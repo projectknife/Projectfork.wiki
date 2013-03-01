@@ -12,7 +12,7 @@ Please note: To submit something to transifex, you need an account. If you don't
 Related to the file size of the main project maybe for further releases it is planned to zip translations in a separate installable language package or in single language packages.
 
 ### Updates on transifex ###
-* Resources on transifex will be automatically updated every few hours. (at this time: the source language files "en-GB" from the github master branch will be used for merging to transifex)
+* Resources on transifex will be automatically updated every few hours. (at this time: the source language files "en-GB" from the github master branch will be used for merging)
 
 ### Updates on github ###
 * at this time: Manual updates from transifex.
