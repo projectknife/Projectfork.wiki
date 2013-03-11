@@ -69,6 +69,14 @@ Coordinator:
 Member:
 *
 
+## Swedish (Sweden) - 63%
+Coordinator:
+* (Per Torstensson) pertorstensson0fd2562ac7744c2c
+
+Member:
+* (Fredrik Wallander) fredrik.wallander
+* (Joel Hansen) johaswe
+
 ## Russian - 67%
 Coordinator:
 * TimurNN
@@ -91,14 +99,6 @@ Coordinator:
 Member:
 * (Igor Pereira) IgorPT
 * (Paulo Pereira) horus68
-
-## Swedish (Sweden) - 35%
-Coordinator:
-* (Per Torstensson) pertorstensson0fd2562ac7744c2c
-
-Member:
-* (Fredrik Wallander) fredrik.wallander
-* (Joel Hansen) johaswe
 
 ## Persian (Iran) - 14%
 Coordinator:
