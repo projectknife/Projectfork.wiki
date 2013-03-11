@@ -24,6 +24,14 @@ Coordinator:
 Member:
 *
 
+## Swedish (Sweden) - 67%
+Coordinator:
+* (Fredrik Wallander) fredrik.wallander
+* (Per Torstensson) pertorstensson0fd2562ac7744c2c
+
+Member:
+* (Joel Hansen) johaswe
+
 ## Thai (Thailand) - 100%
 Coordinator:
 * (AriesAnywhere Anywhere) ariesanywhere
@@ -68,14 +76,6 @@ Coordinator:
 
 Member:
 *
-
-## Swedish (Sweden) - 63%
-Coordinator:
-* (Fredrik Wallander) fredrik.wallander
-* (Per Torstensson) pertorstensson0fd2562ac7744c2c
-
-Member:
-* (Joel Hansen) johaswe
 
 ## Russian - 67%
 Coordinator:
