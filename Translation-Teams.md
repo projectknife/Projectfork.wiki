@@ -71,10 +71,10 @@ Member:
 
 ## Swedish (Sweden) - 63%
 Coordinator:
+* (Fredrik Wallander) fredrik.wallander
 * (Per Torstensson) pertorstensson0fd2562ac7744c2c
 
 Member:
-* (Fredrik Wallander) fredrik.wallander
 * (Joel Hansen) johaswe
 
 ## Russian - 67%
