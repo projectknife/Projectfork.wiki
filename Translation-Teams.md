@@ -4,9 +4,6 @@
 Coordinator:
 * (Marijke Stuivenberg) marijkestuivenberg
 
-Member:
-*
-
 ## German (Germany) - 100%
 Coordinator:
 * lahmizzar
@@ -21,9 +18,6 @@ Member:
 Coordinator:
 * (Balazs Csontos) Balazs
 
-Member:
-*
-
 ## Swedish (Sweden) - 67%
 Coordinator:
 * (Fredrik Wallander) fredrik.wallander
@@ -35,9 +29,6 @@ Member:
 ## Thai (Thailand) - 100%
 Coordinator:
 * (AriesAnywhere Anywhere) ariesanywhere
-
-Member:
-*
 
 ## Catalan (Spain) - 99%
 Coordinator:
@@ -67,15 +58,9 @@ Member:
 Coordinator:
 * (Kaya Zeren) kayazeren
 
-Member:
-*
-
 ## Italian (Italy) - 95%
 Coordinator:
 * (Andrea) fasenderos
-
-Member:
-*
 
 ## Russian - 67%
 Coordinator:
@@ -102,28 +87,16 @@ Member:
 
 ## Persian (Iran) - 14%
 Coordinator:
-
 * revolt68
-Member:
-*
 
 ## Czech (Czech Republic) - 9%
 Coordinator:
 * openpc
 
-Member:
-*
-
 ## Finnish - 0%
 Coordinator:
 * Beluga
 
-Member:
-*
-
 ## Norwegian Bokmål (Norway) - 0%
 Coordinator:
-
 * (Michael Blomberg Bentsen) michaelbentsen
-Member:
-*
