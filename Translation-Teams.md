@@ -4,6 +4,15 @@
 Coordinator:
 * (Marijke Stuivenberg) marijkestuivenberg
 
+## French (France) - 100%
+Coordinator:
+* eaxs
+
+Member:
+* THostettler
+* AlterChildren
+* (Eric Lamy) agerix
+
 ## German (Germany) - 100%
 Coordinator:
 * lahmizzar
@@ -18,7 +27,7 @@ Member:
 Coordinator:
 * (Balazs Csontos) Balazs
 
-## Swedish (Sweden) - 67%
+## Swedish (Sweden) - 89%
 Coordinator:
 * (Fredrik Wallander) fredrik.wallander
 * (Per Torstensson) pertorstensson0fd2562ac7744c2c
@@ -37,15 +46,6 @@ Coordinator:
 Member:
 * (el_libre como el chaval) el_libre
 * carmyman
-
-## French (France) - 99%
-Coordinator:
-* eaxs
-
-Member:
-* THostettler
-* AlterChildren
-* (Eric Lamy) agerix
 
 ## Spanish - 99%
 Coordinator:
