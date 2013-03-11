@@ -1,4 +1,4 @@
-All [translations](wiki/Translation-Team) are welcome to be submitted on our transifex project, but before you go and they will be accepted, please follow these simple steps:
+All [translations](Translation-Team) are welcome to be submitted on our transifex project, but before you go and they will be accepted, please follow these simple steps:
 
 ### How to contribute ###
 1) Have a look at [projectfork project](https://www.transifex.com/projects/p/projectfork-languages/) on transifex if there is already a translation in your language.
