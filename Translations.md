@@ -7,7 +7,13 @@ All [translations](Translation-Teams) are welcome to be submitted on our transif
 
 Please note: To submit something to transifex, you need an account. If you don't have an account, [simply register one](https://www.transifex.com/signup/) - its free!
 
-2) Fully translated language files find their way in the repository here on github
+2) Lets start to translate Projecfork files...
+* ...click at your language,
+* ...click the desired file.
+
+3) You can use either the transifex online editor (translate every string with the online editor) or upload a translated .ini file (transifex try to read every string of that file - after you've uploaded a file, please review your translation by using the transifex online editor)
+
+4) Fully translated language files find their way in the repository here on github
 
 Related to the file size of the main project maybe for further releases it is planned to zip translations in a separate installable language package or in single language packages.
 
@@ -17,6 +23,9 @@ Related to the file size of the main project maybe for further releases it is pl
 ### Updates on github ###
 * at this time: Manual updates from transifex.
 * therefore: Only full translated languages will be merged with the dev/master branch.
+
+---------------------------
+Developer may find further informations below (how to use the transifex windows client)
 
 ### The Transifex-Client for Windows ###
 The Transifex Command-line Client is a command line tool that enables you to easily manage your translations within a project without the need of an elaborate UI system.
