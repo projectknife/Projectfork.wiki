@@ -27,7 +27,7 @@ Member:
 Coordinator:
 * (Balazs Csontos) Balazs
 
-## Swedish (Sweden) - 89%
+## Swedish (Sweden) - 100%
 Coordinator:
 * (Fredrik Wallander) fredrik.wallander
 * (Per Torstensson) pertorstensson0fd2562ac7744c2c
