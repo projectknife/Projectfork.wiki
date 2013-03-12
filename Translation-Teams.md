@@ -52,6 +52,7 @@ Coordinator:
 * (Julio Abundis) JulioAbundis
 
 Member:
+* (Christian Mauro) cmauro
 * (Paul Greene) paulgreene
 
 ## Turkish (Turkey) - 99%
