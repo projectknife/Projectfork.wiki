@@ -41,7 +41,7 @@ In order that the project on Transifex pulls changes from resource files automat
 Downloading translations from Transifex file by file its cumbersome and annoying! Lets make life easier ;)
 
 copy the downloaded tx.exe in your project folder (eg. Projectfork) and open a shell (Windows/Git)
-simply use the command "tx.exe pull -l &lt;lang&gt;" for &lt;lang&gt; you have to use the language code from transifex not the joomla language code style. (eg. en_GB, or nl, etc... see picture)
+simply use the command "tx.exe pull -l &lt;lang&gt;" for &lt;lang&gt; you have to use the language code from transifex not the joomla language code style. (eg. en_GB, or nl, etc... see picture) (for Git-Shell may you have to use ".\tx.exe pull -l &lt;lang&gt;")
 
 ![transifex language tag](http://img811.imageshack.us/img811/8671/bildschirmfoto20130228u.png)
 
