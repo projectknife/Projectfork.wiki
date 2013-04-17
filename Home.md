@@ -4,5 +4,5 @@ Welcome to the Projectfork wiki!
 * [Downloading the code](https://github.com/projectfork/Projectfork/wiki/Downloading-the-code)
 * [Initial setup] (https://github.com/projectfork/Projectfork/wiki/Initial setup)
 
-### Contributing ###
-* [Projectfork Translations] (/projectfork/Translations/wiki)
+### Other Projects ###
+* [Projectfork - Translations] (/projectfork/Translations/wiki)
