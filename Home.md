@@ -5,4 +5,4 @@ Welcome to the Projectfork wiki!
 * [Initial setup] (https://github.com/projectfork/Projectfork/wiki/Initial setup)
 
 ### Contributing ###
-* [Translations] (/projectfork/Translations/wiki)
+* [Projectfork Translations] (/projectfork/Translations/wiki)
