@@ -4,8 +4,8 @@ Welcome to the Projectfork wiki!
 * To get in touch with Projectfork, please read the [Projectfork documentation](https://projectfork.net/docs) on our website
 
 ## Quick start for developer and power users ##
-* [Downloading the code](Downloading-the-code)
-* [Versioning](versioning)
+* [Downloading the code](wiki/Downloading-the-code)
+* [Versioning](wiki/versioning)
 
 ## Other Projects ##
 * [Projectfork - Translations] (/projectfork/Translations/wiki)
