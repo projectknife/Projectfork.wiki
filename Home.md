@@ -4,9 +4,10 @@ Welcome to the Projectfork wiki!
 * To learn how to work with Projektfork, please read the official [Projectfork documentation](https://projectfork.net/docs) on our website
 
 ## Quick start for developer and power users
-* [Contributing to this Project](wiki/Contributing-to-this-project)
+* [Contributing to this Project](CONTRIBUTING.md)
 * [Downloading the code](wiki/Downloading-the-code)
 * [Versioning](wiki/Versioning)
+* [HTML and CSS code guide](html-and-css-code-guide)
 
 
 ## Other Projects
