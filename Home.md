@@ -4,12 +4,10 @@ Welcome to the Projectfork wiki!
 * To learn how to work with Projektfork, please read the official [Projectfork documentation](https://projectfork.net/docs) on our website
 
 ## Quick start for developer and power users
+* [Contributing to this Project](wiki/contributing)
 * [Downloading the code](wiki/Downloading-the-code)
 * [Versioning](wiki/versioning)
 
-## Contributing to this Project (The Guidelines)
-* [Issue Guidelines](wiki/issue-guidelines)
-* [Coding Guidelines](wiki/coding-guidelines)
 
 ## Other Projects
 * [Projectfork - Translations] (/projectfork/Translations/wiki)
