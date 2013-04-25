@@ -2,7 +2,7 @@ For transparency and for striving to maintain backward compatibility, Projectfor
 
 Projectfork releases will be numbered with the following format:
 
-`<major>.<minor>.patch`
+`<major>.<minor>.<patch>`
 
 And constructed with the following guidelines:
 
