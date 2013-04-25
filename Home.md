@@ -7,7 +7,6 @@ Welcome to the Projectfork wiki!
 * [Contributing to this Project](CONTRIBUTING.md)
 * [Downloading the code](wiki/Downloading-the-code)
 * [Versioning](wiki/Versioning)
-* [HTML and CSS code guide](wiki/html-and-css-code-guide)
 
 
 ## Other Projects
