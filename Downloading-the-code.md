@@ -15,3 +15,7 @@ Next, extract the archive you've just downloaded to your desktop and create a ne
 
 This is is now your installable Joomla package. You can use it for a new install, or as update.
 **Please be careful** when operating on the *dev branch*, as it may not be fully operational and in worst cases, even break your site. Taking a backup before installing is strongly recommended!
+
+### Update 01/29/2013:
+If you're installing the dev branch code over a 4.0 or 4.1dev release, you might see this notice 6 times after the installation: ```JInstaller: :Install: Cannot find XML setup file```
+This is a false-positive; the messages are displayed because the Joomla installer tries to _update_ 6 plugins that did not exist before this date. That's all.
