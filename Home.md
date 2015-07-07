@@ -1,7 +1,7 @@
 Welcome to the Projectfork wiki!
 
 ## Quick start for end users
-* To learn how to work with Projektfork, please read the official [Projectfork documentation](https://projectfork.net/docs) on our website
+* To learn how to work with Projectfork, please read the official [Projectfork documentation](https://projectfork.net/docs) on our website
 
 ## Quick start for developer and power users
 * [Contributing to this Project](CONTRIBUTING.md)
